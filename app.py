@@ -83,7 +83,7 @@ fig1 = px.line(
     markers=True,
     title="Monthly Revenue Trend"
 )
-st.plotly_chart(fig1, use_container_width=True)
+st.plotly_chart(fig1, width="stretch")
 st.subheader("📦 Category-wise Revenue")
 category_sales = (
     filtered_df.groupby("Category")["Revenue"]
@@ -97,7 +97,7 @@ fig2 = px.pie(
     hole=0.4,
     title="Revenue Contribution by Category"
 )
-st.plotly_chart(fig2, use_container_width=True)
+st.plotly_chart(fig2,width="stretch")
 st.subheader("🏆 Product Performance")
 product_sales = (
     filtered_df.groupby("Product")
